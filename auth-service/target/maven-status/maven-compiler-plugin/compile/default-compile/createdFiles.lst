@@ -1,0 +1,12 @@
+com\quiz\auth\repository\UserRepository.class
+com\quiz\auth\dto\RegisterResponse.class
+com\quiz\auth\exception\UserAlreadyExistsException.class
+com\quiz\auth\config\SecurityConfig.class
+com\quiz\auth\AuthServiceApplication.class
+com\quiz\auth\exception\GlobalExceptionHandler.class
+com\quiz\auth\dto\Role.class
+com\quiz\auth\service\AuthService.class
+com\quiz\auth\controller\AuthController.class
+com\quiz\auth\entity\UserEntity.class
+com\quiz\auth\service\AuthServiceImpl.class
+com\quiz\auth\dto\RegisterRequest.class

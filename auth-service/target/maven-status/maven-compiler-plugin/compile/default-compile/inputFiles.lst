@@ -1,0 +1,12 @@
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\AuthServiceApplication.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\config\SecurityConfig.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\controller\AuthController.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\dto\RegisterRequest.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\dto\RegisterResponse.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\dto\Role.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\entity\UserEntity.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\exception\GlobalExceptionHandler.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\exception\UserAlreadyExistsException.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\repository\UserRepository.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\service\AuthService.java
+C:\Users\RLGK\git\event-driven-quiz-platform\auth-service\src\main\java\com\quiz\auth\service\AuthServiceImpl.java
