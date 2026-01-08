@@ -7,6 +7,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import com.quiz.auth.dto.LoginRequest;
+import com.quiz.auth.dto.LoginResponse;
 import com.quiz.auth.dto.RegisterRequest;
 import com.quiz.auth.dto.RegisterResponse;
 import com.quiz.auth.service.AuthService;
@@ -29,5 +31,12 @@ public class AuthController {
 
 		RegisterResponse response = authService.register(request);
 		return ResponseEntity.status(HttpStatus.CREATED).body(response);
+	}
+	
+	@PostMapping("/login")
+	public ResponseEntity<LoginResponse> login(@Valid @RequestBody LoginRequest request) {
+
+		LoginResponse response = authService.login(request);
+		return ResponseEntity.ok(response);
 	}
 }
